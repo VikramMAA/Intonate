@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intonate: voice coach and executive speaking training</title>
+<meta name="claude:search" content="Language chooser for the Intonate website, a voice and executive speaking coaching business. It sends visitors to the English or German home page.">
+<meta name="description" content="Voice training and executive speaking coaching with Prakash Paul. Choose English or Deutsch.">
+<link rel="canonical" href="https://intonate.net/">
+<link rel="alternate" hreflang="en" href="https://intonate.net/en/">
+<link rel="alternate" hreflang="de" href="https://intonate.net/de/">
+<link rel="alternate" hreflang="x-default" href="https://intonate.net/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+  // Send visitors to their language. On Netlify the same happens server side (see netlify.toml).
+  try {
+    var saved = localStorage.getItem('intonate-lang');
+    var l = saved || ((navigator.language || 'en').toLowerCase().indexOf('de') === 0 ? 'de' : 'en');
+    location.replace(l + '/index.html');
+  } catch (e) {}
+</script>
+</head>
+<body>
+<main class="stub"><div class="wrap" style="text-align:center">
+  <h1 class="logo" style="justify-content:center;margin-bottom:24px"><svg viewBox="0 0 30 38" aria-hidden="true"><rect x="8" y="1" width="14" height="22" rx="7" fill="#E3702B"/><path d="M4 16v1a11 11 0 0 0 22 0v-1" fill="none" stroke="#1C2230" stroke-width="2.6" stroke-linecap="round"/><path d="M15 28v6M9 36h12" stroke="#1C2230" stroke-width="2.6" stroke-linecap="round"/></svg><span>Intonate</span></h1>
+  <p><a class="btn btn-primary" href="en/index.html" hreflang="en">English</a> &nbsp; <a class="btn btn-ghost" href="de/index.html" hreflang="de" lang="de">Deutsch</a></p>
+</div></main>
+</body>
+</html>

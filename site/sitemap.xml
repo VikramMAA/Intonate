@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://intonate.net/en/</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/"/></url>
+  <url><loc>https://intonate.net/de/</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/"/></url>
+  <url><loc>https://intonate.net/en/voice-training</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/voice-training"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/stimmtraining"/></url>
+  <url><loc>https://intonate.net/de/stimmtraining</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/voice-training"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/stimmtraining"/></url>
+  <url><loc>https://intonate.net/en/executive-power-speaking</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/executive-power-speaking"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/executive-power-speaking"/></url>
+  <url><loc>https://intonate.net/de/executive-power-speaking</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/executive-power-speaking"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/executive-power-speaking"/></url>
+  <url><loc>https://intonate.net/en/voiceover-radio</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/voiceover-radio"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/voiceover-radio"/></url>
+  <url><loc>https://intonate.net/de/voiceover-radio</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/voiceover-radio"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/voiceover-radio"/></url>
+  <url><loc>https://intonate.net/en/workshops</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/workshops"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/workshops"/></url>
+  <url><loc>https://intonate.net/de/workshops</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/workshops"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/workshops"/></url>
+  <url><loc>https://intonate.net/en/corporate</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/corporate"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/firmen"/></url>
+  <url><loc>https://intonate.net/de/firmen</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/corporate"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/firmen"/></url>
+  <url><loc>https://intonate.net/en/about</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/about"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/ueber-mich"/></url>
+  <url><loc>https://intonate.net/de/ueber-mich</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/about"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/ueber-mich"/></url>
+  <url><loc>https://intonate.net/en/blog</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/blog"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/blog"/></url>
+  <url><loc>https://intonate.net/de/blog</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/blog"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/blog"/></url>
+  <url><loc>https://intonate.net/en/contact</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/contact"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/kontakt"/></url>
+  <url><loc>https://intonate.net/de/kontakt</loc><xhtml:link rel="alternate" hreflang="en" href="https://intonate.net/en/contact"/><xhtml:link rel="alternate" hreflang="de" href="https://intonate.net/de/kontakt"/></url>
+</urlset>

@@ -1,0 +1,72 @@
+# Intonate on Netlify. Static site, no build step. The site lives in /site.
+[build]
+  publish = "site"
+  command = ""
+
+# Preview only: keep the Netlify test address out of Google. Remove this block at launch on intonate.net.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Root: German-speaking browsers go to /de/, everyone else to /en/.
+[[redirects]]
+  from = "/"
+  to = "/de/"
+  status = 302
+  conditions = {Language = ["de"]}
+[[redirects]]
+  from = "/"
+  to = "/en/"
+  status = 302
+
+# Old WordPress addresses, so existing links and rankings carry over at launch.
+[[redirects]]
+  from = "/executive-power-speaking/"
+  to = "/en/executive-power-speaking"
+  status = 301
+[[redirects]]
+  from = "/about-us/"
+  to = "/en/about"
+  status = 301
+[[redirects]]
+  from = "/contact-us/"
+  to = "/en/contact"
+  status = 301
+[[redirects]]
+  from = "/upcoming-workshops/"
+  to = "/en/workshops"
+  status = 301
+[[redirects]]
+  from = "/public-speaking-and-confidence-workshop-for-youngsters/"
+  to = "/en/workshops"
+  status = 301
+[[redirects]]
+  from = "/intonate-corporate/"
+  to = "/en/corporate"
+  status = 301
+[[redirects]]
+  from = "/blog/*"
+  to = "/en/blog"
+  status = 301
+[[redirects]]
+  from = "/testimonials/"
+  to = "/en/#testimonials"
+  status = 301
+[[redirects]]
+  from = "/faqs/"
+  to = "/en/#faq"
+  status = 301
+[[redirects]]
+  from = "/gallery/"
+  to = "/en/about"
+  status = 301
+[[redirects]]
+  from = "/news/"
+  to = "/en/about"
+  status = 301
