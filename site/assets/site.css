@@ -42,7 +42,7 @@ p{margin:0 0 1em;max-width:68ch}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--serif);font-size:26px;font-weight:600;flex:none}
 .logo svg{width:30px;height:38px}
 .nav{display:flex;gap:4px;margin-left:auto;align-items:center}
-.nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:10px 10px;border-radius:8px}
+.nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:10px 9px;border-radius:8px;white-space:nowrap}
 .nav a:hover,.nav a[aria-current=page]{background:var(--sand)}
 .lang{display:flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden;flex:none}
 .lang a{font-size:13px;font-weight:600;padding:6px 10px;text-decoration:none;color:var(--ink);min-width:40px;text-align:center}
@@ -222,9 +222,9 @@ form.enquiry{background:var(--paper);border-radius:24px;padding:28px;color:var(-
 .legal h2{font-size:26px;margin-top:1.4em}
 .legal h2:first-child{margin-top:0}
 .nav-cta{display:none}
-@media (max-width:1060px){.nav.open .nav-cta{display:block;font-weight:600;color:var(--ember)}}
+@media (max-width:1240px){.nav.open .nav-cta{display:block;font-weight:600;color:var(--ember)}}
 
-@media (max-width:1060px){
+@media (max-width:1240px){
   .nav{display:none}
   .menu-btn,.head-wa{display:inline-flex}
   .head-in{gap:10px}
