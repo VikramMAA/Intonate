@@ -36,7 +36,7 @@
   status = 301
 [[redirects]]
   from = "/contact-us/"
-  to = "/en/contact"
+  to = "/en/assessment"
   status = 301
 [[redirects]]
   from = "/upcoming-workshops/"
@@ -60,7 +60,7 @@
   status = 301
 [[redirects]]
   from = "/faqs/"
-  to = "/en/#faq"
+  to = "/en/assessment"
   status = 301
 [[redirects]]
   from = "/gallery/"
@@ -69,4 +69,30 @@
 [[redirects]]
   from = "/news/"
   to = "/en/about"
+  status = 301
+
+# Pages renamed in the Dec 22 build (old preview addresses).
+[[redirects]]
+  from = "/en/voice-training"
+  to = "/en/leadership-voice"
+  status = 301
+[[redirects]]
+  from = "/en/voice-training.html"
+  to = "/en/leadership-voice"
+  status = 301
+[[redirects]]
+  from = "/en/contact"
+  to = "/en/assessment"
+  status = 301
+[[redirects]]
+  from = "/en/contact.html"
+  to = "/en/assessment"
+  status = 301
+[[redirects]]
+  from = "/de/kontakt"
+  to = "/de/analyse"
+  status = 301
+[[redirects]]
+  from = "/de/kontakt.html"
+  to = "/de/analyse"
   status = 301

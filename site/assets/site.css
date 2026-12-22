@@ -57,7 +57,7 @@ p{margin:0 0 1em;max-width:68ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font:600 16px/1.2 var(--sans);text-decoration:none;cursor:pointer;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
 .btn:hover{transform:translateY(-1px)}
 .btn-primary{background:var(--amber);color:var(--ink)}           /* Ink on Amber, 5.0:1 */
-.btn-primary:hover{background:#ec7d38;color:var(--ink)}
+.btn-primary:hover{background:var(--amber);color:var(--ink);box-shadow:0 6px 16px rgba(180,80,26,.25)}
 .btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
 .btn-ghost:hover{background:var(--ink);color:var(--paper)}
 .btn-light{border-color:var(--paper);color:var(--paper)}
@@ -193,6 +193,36 @@ form.enquiry{background:var(--paper);border-radius:24px;padding:28px;color:var(-
 .stub{padding:80px 0 96px}
 .stub .box{background:#fff;border:1.5px dashed var(--ember);border-radius:24px;padding:32px;max-width:760px}
 .stub ul{padding-left:20px}
+
+
+/* Inner pages (Dec 22 build) */
+.hero-page{padding:64px 0 48px;border-bottom:1px solid var(--line)}
+.hero-page .lede{font-size:21px;max-width:60ch}
+.hero-page h1{max-width:22ch}
+.proof-note{margin:14px 0 0;font-size:13px}
+.narrow{max-width:820px}
+.ticks{list-style:none;padding:0;margin:0 0 1em;display:grid;gap:12px}
+.ticks li{position:relative;padding-left:30px;max-width:64ch}
+.ticks li::before{content:"";position:absolute;left:2px;top:.5em;width:14px;height:8px;border-left:2.5px solid var(--teal);border-bottom:2.5px solid var(--teal);transform:rotate(-45deg)}
+.ticks b{color:var(--ink)}
+.band-ink .ticks b{color:var(--paper)}
+.after{margin-top:22px;font-size:16px}
+.method-link,.coach-link{margin-top:24px}
+.band-ink a{color:var(--paper)}
+.band-ink .split h2{color:var(--paper)}
+.cta-band{text-align:left}
+.cta-btn{margin-top:24px}
+.foot-claim{font-family:var(--serif);color:var(--paper);font-size:17px;line-height:1.35}
+.foot-social{margin-top:12px}
+.foot-h2{margin-top:22px}
+.check{display:flex;gap:10px;align-items:flex-start;margin:6px 0 18px;font-size:14px;line-height:1.45}
+.check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--teal)}
+.check label{color:var(--slate)}
+.legal-sec{padding:56px 0 80px}
+.legal h2{font-size:26px;margin-top:1.4em}
+.legal h2:first-child{margin-top:0}
+.nav-cta{display:none}
+@media (max-width:1060px){.nav.open .nav-cta{display:block;font-weight:600;color:var(--ember)}}
 
 @media (max-width:1060px){
   .nav{display:none}
