@@ -101,7 +101,7 @@ def head(lang, key, title, desc):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=20261222">
 {jsonld() if key == "home" else ""}
 </head>
 <body>
@@ -157,7 +157,7 @@ def foot(lang):
   <a class="btn btn-ghost" href="{href('assessment', lang)}#contact" data-track="mbar_contact">{CHAT} {t["contact_short"]}</a>
   <a class="btn btn-primary" href="{href('assessment', lang)}" data-track="mbar_assessment">{t["cta_short"]}</a>
 </div>
-<script src="../assets/site.js" defer></script>
+<script src="../assets/site.js?v=20261222" defer></script>
 </body>
 </html>
 '''
@@ -293,7 +293,7 @@ ROOT = f'''<!DOCTYPE html>
 <link rel="alternate" hreflang="en" href="{BASE}/en/">
 <link rel="alternate" hreflang="de" href="{BASE}/de/">
 <link rel="alternate" hreflang="x-default" href="{BASE}/">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=20261222">
 <script>
   try {{
     var saved = localStorage.getItem('intonate-lang');

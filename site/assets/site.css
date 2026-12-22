@@ -218,6 +218,8 @@ form.enquiry{background:var(--paper);border-radius:24px;padding:28px;color:var(-
 .check{display:flex;gap:10px;align-items:flex-start;margin:6px 0 18px;font-size:14px;line-height:1.45}
 .check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--teal)}
 .check label{color:var(--slate)}
+form.enquiry a{color:var(--ember)}
+form.enquiry a:hover{color:var(--ink)}
 .legal-sec{padding:56px 0 80px}
 .legal h2{font-size:26px;margin-top:1.4em}
 .legal h2:first-child{margin-top:0}
