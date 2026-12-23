@@ -15,7 +15,7 @@ EN = {
 "nav": {"corporate": "Corporate"},
 "ui": {
   "skip": "Skip to content", "menu": "Menu", "nav_label": "Main menu", "more": "Learn more",
-  "cta_short": "Request your assessment", "contact_short": "Write to me",
+  "cta_mobile": "Free assessment", "cta_short": "Request your assessment", "contact_short": "Write to me",
   "preview": "<strong>Preview draft.</strong> Items marked with a dashed box are still to be confirmed or supplied by Prakash.",
   "foot_tag": "Intonate · Executive Power Speaking",
   "claim": "Sound better. Speak better. Communicate better. Lead better.",

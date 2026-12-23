@@ -15,7 +15,7 @@ DE = {
 "nav": {"corporate": "Unternehmen"},
 "ui": {
   "skip": "Zum Inhalt springen", "menu": "Menü", "nav_label": "Hauptmenü", "more": "Mehr erfahren",
-  "cta_short": "Analyse anfragen", "contact_short": "Kontakt",
+  "cta_mobile": "Analyse anfragen", "cta_short": "Analyse anfragen", "contact_short": "Kontakt",
   "preview": "<strong>Vorschau-Entwurf.</strong> Gestrichelt markierte Stellen muss Prakash noch bestätigen oder liefern.",
   "foot_tag": "Intonate · Executive Power Speaking",
   "claim": "Besser klingen. Besser sprechen. Besser kommunizieren. Besser führen.",
